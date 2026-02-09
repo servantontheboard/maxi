@@ -78,8 +78,8 @@ const CONFIG = {
     music: {
         enabled: true,                     // Music feature is enabled
         autoplay: true,                    // Try to autoplay (note: some browsers may block this)
-        musicUrl: "https://res.cloudinary.com/dzqgyxvu5/raw/upload/v1770674567/listen-to-your-heart-roxette-60412026073_pydsya.html", // Music streaming URL
-        startText: "🎵 Play Music",        // Button text to start music
+        musicUrl: "https://cdn9.sefon.pro/prev/soTjTNHzhS3mGOn3jOA39g/1770718163/1/Roxette%20-%20Listen%20To%20Your%20Heart%20%28192kbps%29.mp3", // Music streaming URL
+        startText: "🎵 Listen to your GUTs",        // Button text to start music
         stopText: "🔇 Stop Music",         // Button text to stop music
         volume: 0.5                        // Volume level (0.0 to 1.0)
     }
